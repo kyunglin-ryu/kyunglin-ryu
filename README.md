@@ -1,5 +1,5 @@
 <a href="https://tokscale.ai/u/kyunglin-ryu">
-  <img src="https://raw.githubusercontent.com/kyunglin-ryu/kyunglin-ryu/main/assets/profile.svg?v=64301373b9d1" alt="kyunglin-ryu · AI coding activity, model mix, token usage, and Tokscale rank #637 by all-time tokens" width="1000">
+  <img src="https://raw.githubusercontent.com/kyunglin-ryu/kyunglin-ryu/main/assets/profile.svg?v=6b21bba3f490" alt="kyunglin-ryu · AI coding activity, model mix, token usage, and Tokscale rank #639 by all-time tokens" width="1000">
 </a>
 
 <p align="center">
